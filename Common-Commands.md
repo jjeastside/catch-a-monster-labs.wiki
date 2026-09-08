@@ -79,6 +79,7 @@ Before publishing larger data changes:
 node app/scripts/import-csv.mjs
 npm run build
 ```
+
 ---
 
 ## Git Quick Commands
@@ -98,9 +99,7 @@ git commit -m "Describe the change"
 git push
 ```
 
-For the complete branching and merge process, see:
-
-**[[Git Workflow]]**
+For the complete branching and merge process, see **[[Git Workflow]]**.
 
 ---
 
