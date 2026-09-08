@@ -58,17 +58,11 @@ Good to run before publishing major changes.
 node app/scripts/import-csv.mjs
 ```
 
-Runs the CAM Lab CSV importer.
+Runs the CAM Lab data importer after updating game data such as monsters, skills, skill effects, passives, achievements, monster-skill relationships, or source/location data.
 
-Use this after updating data such as:
+Example successful output:
 
-- monsters
-- skills
-- skill effects
-- passives
-- achievements
-- monster-skill relationships
-- source/location data
+![CAM Lab CSV importer example](https://raw.githubusercontent.com/jjeastside/catch-a-monster-labs/main/docs/images/importer-example.png)
 
 ### Typical Data Update
 
@@ -77,7 +71,7 @@ node app/scripts/import-csv.mjs
 npm run dev
 ```
 
-Run the importer, then verify the updated data in the site.
+Run the importer first, then verify the updated data in the site.
 
 Before publishing larger data changes:
 
@@ -85,7 +79,6 @@ Before publishing larger data changes:
 node app/scripts/import-csv.mjs
 npm run build
 ```
-
 ---
 
 ## Git Quick Commands
